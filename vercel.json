@@ -1,8 +1,21 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    { "source": "/", "destination": "/api/index?rota=pagina" },
-    { "source": "/painel", "destination": "/api/index?rota=painel" },
-    { "source": "/img/:nome", "destination": "/api/index?rota=img&nome=:nome" }
+    {
+      "source": "/",
+      "destination": "/api/index?rota=pagina"
+    },
+    {
+      "source": "/painel",
+      "destination": "/api/index?rota=painel"
+    },
+    {
+      "source": "/img/:nome",
+      "destination": "/api/index?rota=img&nome=:nome"
+    },
+    {
+      "source": "/:slug",
+      "destination": "/api/index?rota=pagina&slug=:slug"
+    }
   ]
 }
